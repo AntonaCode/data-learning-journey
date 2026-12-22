@@ -41,5 +41,6 @@ Learnings
 * COALESCE to replace NULL values
 * EXTRACT to get the specific Day, Week (even week!!), Month, Year, Time from a DATE, DATETIME
 * .df() am Ende eines DuckDB Codes um es in einen besser lesbaren DataFrame umzuwandeln
+* In SQL, single quotes are for text and double quotes are for names.
 
 
