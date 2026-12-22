@@ -24,7 +24,13 @@ LEFT JOIN module_clicks_4_weeks AS w
 
 Kaggle
 * World Bank Education Data
-* 
+* """
+  SELECT country_name, AVG(value) as avg_ed_spending_pct
+  FROM bigquery-public-data.world_bank_intl_education.international_education
+  WHERE indicator_code = "SE.XPD.TOTL.GD.ZS" AND year BETWEEN 2010 AND 2017
+  GROUP BY country_name
+  ORDER BY avg_ed_spending_pct DESC
+                          """
 * World Bank Common Codes for Data
 * """
 SELECT indicator_code, indicator_name, COUNT(*) as num_rows
