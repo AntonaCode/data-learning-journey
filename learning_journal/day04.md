@@ -22,7 +22,8 @@ LEFT JOIN module_clicks_4_weeks AS w
 * COALESCE
 *   duckdb.sql("SELECT final_result, COUNT(1) as num_enrollment, MEDIAN(COALESCE(total_clicks_4_weeks, 0)) as median_clicks_4_weeks FROM weeks_4_and_dropout GROUP BY final_result")
 
-Kaggle
+Kaggle (Lesson 4 & Lesson 5)
+*Lesson 4: ORDER BY
 * World Bank Education Data
 * """
   SELECT country_name, AVG(value) as avg_ed_spending_pct
